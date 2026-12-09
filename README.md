@@ -10,7 +10,7 @@ My BS Cyber Security is in its final 2 courses.
 
 ## Flagship project
 
-### [SOCIRIS Evidence Stack](https://github.com/huzaifatariq-sahibops/sociris-evidence)
+### [Ops Evidence Stack](https://github.com/huzaifatariq-sahibops/ops-evidence-stack)
 
 A verified local DevSecOps MVP built as one coherent operations project:
 
@@ -38,7 +38,7 @@ This is a local evidence stack, not an internet-facing production deployment. Th
 
 ## Current direction
 
-I am targeting Technical Operations, Application Support, Linux/Systems Support, and junior cloud-operations roles. My immediate project roadmap is to deepen SOCIRIS with fresh Home/WSL evidence, security checks, monitoring, and carefully scoped deployment work, only as each layer is implemented and verified.
+I am targeting Technical Operations, Application Support, Linux/Systems Support, and junior cloud-operations roles. My immediate project roadmap is to deepen the Ops Evidence Stack with fresh Home/WSL evidence, security checks, monitoring, and carefully scoped deployment work, only as each layer is implemented and verified.
 
 ## Portfolio principles
 
