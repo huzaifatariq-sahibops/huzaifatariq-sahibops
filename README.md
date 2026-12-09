@@ -4,7 +4,9 @@
 
 I have four years of experience at Al Nafi across operational support, email automation, live-session delivery, process documentation, troubleshooting, and community systems. I am moving into a genuine technical-growth role where I can combine that operational reliability with hands-on Linux, application support, cloud, and systems work.
 
-My BS Cyber Security coursework is reportedly complete; official completion/transcript evidence and degree issuance remain pending.
+In numbers: 1,700+ live sessions run (1,800+ hours), 248 online EduQual oral exams hosted, 1,600+ email campaigns sent (11M+ emails) to 1M+ subscribers.
+
+My BS Cyber Security is in its final 2 courses.
 
 ## Flagship project
 
@@ -18,7 +20,7 @@ A verified local DevSecOps MVP built as one coherent operations project:
 - GitHub Actions workflow that validates Compose, builds the stack, waits for health, tests live endpoints, and cleans up
 - Operations and log guide, controlled application-outage runbook, recovery evidence, and architecture diagram
 
-This is a local evidence stack—not an internet-facing production deployment. The repository states what each test proves and what remains future work.
+This is a local evidence stack, not an internet-facing production deployment. The repository states what each test proves and what remains future work.
 
 ## Supporting hands-on evidence
 
@@ -31,12 +33,12 @@ This is a local evidence stack—not an internet-facing production deployment. T
 
 - Reliable technical and operational support across live digital services
 - Troubleshooting, documentation, permissions, recordings, and cross-team handoffs
-- Email-marketing operations and more than 155 automation workflows
+- Email operations: 1,600+ campaigns, 373 lists, 900+ tags and 32 automated journeys
 - Evidence-first learning: reproduce, inspect, explain, test failure, recover, and document limits
 
 ## Current direction
 
-I am targeting Technical Operations, Application Support, Linux/Systems Support, and junior cloud-operations roles. My immediate project roadmap is to deepen SOCIRIS with fresh Home/WSL evidence, security checks, monitoring, and carefully scoped deployment work—only as each layer is implemented and verified.
+I am targeting Technical Operations, Application Support, Linux/Systems Support, and junior cloud-operations roles. My immediate project roadmap is to deepen SOCIRIS with fresh Home/WSL evidence, security checks, monitoring, and carefully scoped deployment work, only as each layer is implemented and verified.
 
 ## Portfolio principles
 
