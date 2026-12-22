@@ -1,52 +1,46 @@
 # Assalamu Alaikum, I'm Muhammad Huzaifa Tariq
 
-**Technical Operations & Application Support | Linux, Docker & CI/CD | Building evidence-first systems projects**
+**Junior DevOps | Linux, Bash, AWS, Docker, Jenkins CI/CD, GitHub Actions | Karachi**
 
-I have four years of experience at Al Nafi across operational support, email automation, live-session delivery, process documentation, troubleshooting, and community systems. I am moving into a genuine technical-growth role where I can combine that operational reliability with hands-on Linux, application support, cloud, and systems work.
+Four years running live technical operations at Al Nafi, an online IT and cloud college: an AWS SES email platform with 1M+ subscribers, 1,700+ live sessions (1,800+ hours) and 248 online exams. Now moving into DevOps, learning in public with working, tested labs. BS Cyber Security, final 2 courses.
 
-In numbers: 1,700+ live sessions run (1,800+ hours), 248 online EduQual oral exams hosted, 1,600+ email campaigns sent (11M+ emails) to 1M+ subscribers.
+## What I've learned
 
-My BS Cyber Security is in its final 2 courses.
+| Topic | What I can do | Proof |
+|---|---|---|
+| Foundations | Servers and operating systems, networking (IP, CIDR, DNS, ports), cloud models, virtualization, encryption, SDLC | [00-foundations](https://github.com/huzaifatariq-sahibops/devops-learning-labs/tree/main/00-foundations) |
+| Git and GitHub | Branches, merges, remotes, pull requests | All repositories here |
+| Linux administration | Users, groups, permissions, archives and restores, links, services, EBS volumes and fstab, networking and UFW | [01-linux-administration](https://github.com/huzaifatariq-sahibops/devops-learning-labs/tree/main/01-linux-administration), [linux-systems-labs](https://github.com/huzaifatariq-sahibops/linux-systems-labs) |
+| Text processing and logs | grep, awk, sed, cut, find, locate on real log formats | [log-report.sh](https://github.com/huzaifatariq-sahibops/devops-learning-labs/blob/main/01-linux-administration/scripts/log-report.sh) |
+| Bash automation | Functions, error handling, cron jobs with retention, service and website checks | [02-bash-automation](https://github.com/huzaifatariq-sahibops/devops-learning-labs/tree/main/02-bash-automation), [CronJobs_BashScripts](https://github.com/huzaifatariq-sahibops/CronJobs_BashScripts) |
+| AWS | IAM least privilege, EC2, EBS, S3 static hosting, AWS CLI provisioning, EventBridge | [03-aws](https://github.com/huzaifatariq-sahibops/devops-learning-labs/tree/main/03-aws), [AWS-IaC-BashScripts](https://github.com/huzaifatariq-sahibops/AWS-IaC-BashScripts) |
+| Docker | Multi-stage and hardened images, volumes, networks, Compose, Docker Hub / GHCR / ECR, ECS Fargate | [04-docker](https://github.com/huzaifatariq-sahibops/devops-learning-labs/tree/main/04-docker), [ops-evidence-stack](https://github.com/huzaifatariq-sahibops/ops-evidence-stack) |
+| CI/CD | Jenkins declarative and multibranch pipelines, agents, shared libraries; GitHub Actions test pipelines | [05-jenkins-cicd](https://github.com/huzaifatariq-sahibops/devops-learning-labs/tree/main/05-jenkins-cicd) |
+| AWS networking | VPC, public and private subnets, NAT, bastion, load balancer, auto scaling, VPC peering | [06-aws-networking](https://github.com/huzaifatariq-sahibops/devops-learning-labs/tree/main/06-aws-networking) |
+| Learning now | Ansible | |
+| Next | Kubernetes, Terraform, monitoring (Prometheus, Grafana), Azure | |
 
-## Flagship project
+## Projects
+
+### [DevOps Learning Labs](https://github.com/huzaifatariq-sahibops/devops-learning-labs)
+Everything above in one repository, one folder per topic. GitHub Actions runs ShellCheck and hadolint on every file, runs the Linux scripts on a fresh Ubuntu runner, builds every image and starts a three-tier Docker Compose stack (Nginx, Node.js API, MongoDB) on each push.
 
 ### [Ops Evidence Stack](https://github.com/huzaifatariq-sahibops/ops-evidence-stack)
+A Python and SQLite app behind Nginx on Docker Compose: non-root, read-only container with all capabilities dropped, health checks, a GitHub Actions smoke test, and an outage test that found and fixed two real faults (the app ignored SIGTERM; Nginx waited too long for a dead upstream). Documented as a runbook.
 
-A verified local DevSecOps MVP built as one coherent operations project:
+### Also
+- [OverTheWire Bandit Labs](https://github.com/huzaifatariq-sahibops/over-the-wire-bandit-labs): Linux command line and security puzzles
+- [Bash Scripting Exercises](https://github.com/huzaifatariq-sahibops/Bash-Scripting): shell fundamentals and automation
 
-- Python and SQLite application behind an Nginx reverse proxy
-- Two-service Docker Compose stack with only Nginx exposed on host loopback
-- Health checks, persistent data, graceful shutdown, bounded proxy timeouts, and least-privilege controls
-- GitHub Actions workflow that validates Compose, builds the stack, waits for health, tests live endpoints, and cleans up
-- Operations and log guide, controlled application-outage runbook, recovery evidence, and architecture diagram
+## At work (Al Nafi, 2022 to now)
+- Run the in-house email platform on AWS SES: 1,600+ campaigns, 11M+ emails, 373 lists, 32 automated journeys; tested platform releases on staging and reported bugs to DevOps with evidence
+- 1,700+ live sessions and 248 online exams on Zoom, Restream and YouTube: access control, streaming setup, live troubleshooting
+- Run a self-hosted AI agent on an Ubuntu server over Tailscale
 
-This is a local evidence stack, not an internet-facing production deployment. The repository states what each test proves and what remains future work.
-
-## Supporting hands-on evidence
-
-- **[Linux Systems Labs](https://github.com/huzaifatariq-sahibops/linux-systems-labs):** documented Linux foundations, networking, cloud-model, and Python/SQLite application labs with sanitized evidence
-- **[OverTheWire Bandit Labs](https://github.com/huzaifatariq-sahibops/over-the-wire-bandit-labs):** Linux command-line and security problem-solving notes
-- **[Cron and Bash Labs](https://github.com/huzaifatariq-sahibops/CronJobs_BashScripts):** scheduled backup and disk-usage monitoring exercises
-- **[Bash Scripting Exercises](https://github.com/huzaifatariq-sahibops/Bash-Scripting):** shell fundamentals, automation, checks, functions, and error handling
-
-## Professional strengths
-
-- Reliable technical and operational support across live digital services
-- Troubleshooting, documentation, permissions, recordings, and cross-team handoffs
-- Email operations: 1,600+ campaigns, 373 lists, 900+ tags and 32 automated journeys
-- Evidence-first learning: reproduce, inspect, explain, test failure, recover, and document limits
-
-## Current direction
-
-I am targeting Technical Operations, Application Support, Linux/Systems Support, and junior cloud-operations roles. My immediate project roadmap is to deepen the Ops Evidence Stack with fresh Home/WSL evidence, security checks, monitoring, and carefully scoped deployment work, only as each layer is implemented and verified.
-
-## Portfolio principles
-
-- Course material is identified rather than presented as original work.
-- Public claims should link to reproducible evidence.
-- Secrets, private data, account identifiers, and copied paid-course material do not belong in Git.
-- Local lab results are not presented as production experience.
+## How I work
+- Public claims link to something that runs.
+- No secrets, account IDs, private data or copied training material in Git.
+- Lab results are labs, not production experience.
 
 ## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/m-huzaifa-tariq/)
+- [LinkedIn](https://www.linkedin.com/in/m-huzaifa-tariq/) · [Portfolio](https://huzaifatariq-sahibops.github.io)
